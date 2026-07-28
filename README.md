@@ -18,4 +18,4 @@ or serve the whole repo with GitHub Pages.
 
 ## Author
 
-Keshav — CS student, Web Development Intern at Kodbud (Team Blue Lock).
+Keshav — CS student, Web Development Intern at Kodbud.
