@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Job Application Form</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="form-container">
+    <h1>Job Application</h1>
+    <p class="subtitle">Fill out the form below to apply. All fields are required.</p>
+
+    <form id="jobForm" novalidate>
+      <div class="field">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="John Doe">
+        <span class="error" id="nameError"></span>
+      </div>
+
+      <div class="field">
+        <label for="email">Email Address</label>
+        <input type="text" id="email" name="email" placeholder="john@example.com">
+        <span class="error" id="emailError"></span>
+      </div>
+
+      <div class="field">
+        <label for="phone">Phone Number</label>
+        <input type="text" id="phone" name="phone" placeholder="9876543210">
+        <span class="error" id="phoneError"></span>
+      </div>
+
+      <div class="field">
+        <label for="message">Why should we hire you?</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tell us about yourself..."></textarea>
+        <span class="error" id="messageError"></span>
+      </div>
+
+      <button type="submit">Submit Application</button>
+      <p class="success" id="successMsg">✅ Application submitted successfully!</p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
